@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehdi Kawther — Web · AWS · Translation</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--text:#1a202c;--muted:#64748b;--accent:#0f766e;--line:#e2e8f0}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1117;--card:#1a1d27;--text:#e8eaf0;--muted:#94a3b8;--accent:#2dd4bf;--line:#2d3148}}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:900px;margin:0 auto;padding:24px 20px}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
+header b{font-size:18px}
+button{font:inherit;font-weight:600;padding:8px 16px;border-radius:8px;border:1.5px solid var(--accent);background:none;color:var(--accent);cursor:pointer}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.2;margin-bottom:12px}
+.sub{color:var(--muted);font-size:17px;max-width:620px}
+h2{font-size:22px;margin:48px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:14px}
+.tags{margin-top:10px;font-size:12px;color:var(--accent);font-weight:600}
+a{color:var(--accent)}
+footer{margin:56px 0 16px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><b>Mehdi Kawther</b><button id="lang" type="button">العربية</button></header>
+
+<h1 data-i18n="title">Bilingual websites, AWS deployment, Arabic–English translation.</h1>
+<p class="sub" data-i18n="intro">I’m a Master’s student in distributed systems and networks (RSID, USTO-MB, Oran). I build clean websites in Arabic and English and put them online on AWS.</p>
+
+<h2 data-i18n="h_services">Services</h2>
+<div class="grid">
+  <div class="card"><h3 data-i18n="s1t">Bilingual websites</h3><p data-i18n="s1d">Responsive HTML/CSS/JavaScript sites with proper right-to-left Arabic support.</p></div>
+  <div class="card"><h3 data-i18n="s2t">AWS deployment</h3><p data-i18n="s2d">Hosting your site on AWS: EC2 with nginx, databases on RDS, load balancing.</p></div>
+  <div class="card"><h3 data-i18n="s3t">Arabic ↔ English translation</h3><p data-i18n="s3d">Website text, product descriptions and technical IT documents.</p></div>
+</div>
+
+<h2 data-i18n="h_projects">Projects</h2>
+<div class="grid">
+  <div class="card"><h3><a href="https://github.com/mehdikawther5-maker/Smart-Anti-Cheating-Detection-System">Smart Anti-Cheating Detection System</a></h3><p data-i18n="p1">ESP32 scans WiFi and Bluetooth devices; Flask dashboard with live alerts and CSV export.</p><div class="tags">ESP32 · Python · Flask · JavaScript</div></div>
+  <div class="card"><h3><a href="https://github.com/mehdikawther5-maker/promethee-ii-web">PROMETHEE II</a></h3><p data-i18n="p2">Web app for multicriteria decision analysis with the six preference functions and step-by-step results.</p><div class="tags">HTML · CSS · JavaScript</div></div>
+  <div class="card"><h3><a href="https://github.com/mehdikawther5-maker/aws-scalable-web-architecture">AWS scalable web architecture</a></h3><p data-i18n="p3">PHP site on EC2, database on RDS, behind a load balancer with Auto Scaling.</p><div class="tags">AWS · nginx · PHP · RDS</div></div>
+</div>
+
+<h2 data-i18n="h_lang">Languages</h2>
+<p data-i18n="langs">Arabic (native) · French · English (B2)</p>
+
+<footer>
+  <span data-i18n="contact">Contact:</span>
+  <a href="mailto:mehdikawther5@gmail.com">mehdikawther5@gmail.com</a> ·
+  <a href="https://github.com/mehdikawther5-maker">GitHub</a>
+</footer>
+</div>
+
+<script>
+var T={
+en:{title:"Bilingual websites, AWS deployment, Arabic–English translation.",intro:"I’m a Master’s student in distributed systems and networks (RSID, USTO-MB, Oran). I build clean websites in Arabic and English and put them online on AWS.",h_services:"Services",s1t:"Bilingual websites",s1d:"Responsive HTML/CSS/JavaScript sites with proper right-to-left Arabic support.",s2t:"AWS deployment",s2d:"Hosting your site on AWS: EC2 with nginx, databases on RDS, load balancing.",s3t:"Arabic ↔ English translation",s3d:"Website text, product descriptions and technical IT documents.",h_projects:"Projects",p1:"ESP32 scans WiFi and Bluetooth devices; Flask dashboard with live alerts and CSV export.",p2:"Web app for multicriteria decision analysis with the six preference functions and step-by-step results.",p3:"PHP site on EC2, database on RDS, behind a load balancer with Auto Scaling.",h_lang:"Languages",langs:"Arabic (native) · French · English (B2)",contact:"Contact:",btn:"العربية"},
+ar:{title:"مواقع بلغتين، نشر على AWS، وترجمة عربي–إنجليزي.",intro:"أنا طالب ماستر في الأنظمة والشبكات الموزّعة (RSID، جامعة USTO-MB، وهران). أبني مواقع نظيفة بالعربية والإنجليزية وأنشرها على AWS.",h_services:"الخدمات",s1t:"مواقع ثنائية اللغة",s1d:"مواقع متجاوبة بـ HTML/CSS/JavaScript مع دعم صحيح للكتابة من اليمين إلى اليسار.",s2t:"النشر على AWS",s2d:"استضافة موقعك على AWS: خوادم EC2 مع nginx، وقواعد بيانات RDS، وموازنة الحمل.",s3t:"ترجمة عربي ↔ إنجليزي",s3d:"نصوص المواقع، وأوصاف المنتجات، والوثائق التقنية في مجال المعلوماتية.",h_projects:"المشاريع",p1:"جهاز ESP32 يفحص أجهزة WiFi وBluetooth؛ لوحة تحكم Flask مع تنبيهات فورية وتصدير CSV.",p2:"تطبيق ويب للتحليل متعدد المعايير مع دوال التفضيل الست ونتائج خطوة بخطوة.",p3:"موقع PHP على EC2 وقاعدة بيانات على RDS خلف موازن حمل مع توسّع تلقائي.",h_lang:"اللغات",langs:"العربية (لغة أم) · الفرنسية · الإنجليزية (B2)",contact:"التواصل:",btn:"English"}
+};
+var cur="en";
+function apply(l){cur=l;var d=T[l];
+ document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+ document.querySelectorAll("[data-i18n]").forEach(function(e){e.textContent=d[e.dataset.i18n];});
+ document.getElementById("lang").textContent=d.btn;}
+document.getElementById("lang").onclick=function(){apply(cur==="en"?"ar":"en");};
+</script>
+</body>
+</html>
